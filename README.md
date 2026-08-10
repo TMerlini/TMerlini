@@ -14,8 +14,7 @@ Building systems whose output you can re-derive yourself instead of taking on tr
 <table>
 <tr>
 <td align="center" valign="middle">
-  <a href="https://gitroll.io/profile/uvBYfjtNptIadFB0A7WbF3dwnj2Y2" target="_blank">
-    <img src="https://gitroll.io/api/badges/profiles/v1/uvBYfjtNptIadFB0A7WbF3dwnj2Y2?theme=tokyoNight" alt="GitRoll profile badge" height="200" />
+  <a href="https://gitroll.io/profile/uvBYfjtNptIadFB0A7WbF3dwnj2Y2" target="_blank"><img src="https://gitroll.io/api/badges/profiles/v1/uvBYfjtNptIadFB0A7WbF3dwnj2Y2?theme=dark" alt="GitRoll Profile Badge" height="200" /> 
   </a>
 </td>
 <td align="center" valign="middle">
