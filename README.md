@@ -55,7 +55,7 @@ I work on how a machine's claim about its own work can be checked by a stranger.
 
 **Ethereum ERCs I author or co-author** *(all four merged as Draft, 1–2 Dec 2026)*
 
-| Draft | What it does | |
+| ERC | What it does | |
 |---|---|---|
 | **[ERC-8299](https://github.com/ethereum/ERCs/blob/master/ERCS/erc-8299.md)** WYRIWE | input provenance for AI inference | [PR #1810](https://github.com/ethereum/ERCs/pull/1810) |
 | **[ERC-8309](https://github.com/ethereum/ERCs/blob/master/ERCS/erc-8309.md)** | gateway mesh sync for CCIP-Read | [PR #1826](https://github.com/ethereum/ERCs/pull/1826) |
@@ -78,26 +78,24 @@ Also contributing to **ERC-8354** (confidential policy verdicts) and co-authorin
 <table>
 <tr>
 <td align="center" valign="top" width="50%">
-  <a href="https://github.com/TMerlini/Scaffold-Push-Service"><img src="https://raw.githubusercontent.com/TMerlini/TMerlini/main/PWA.png" alt="Scaffold Push Service" width="280" /></a>
-  <br/><br/>
-  <strong><a href="https://github.com/TMerlini/Scaffold-Push-Service">Scaffold Push Service</a></strong>
-  <br/><sub>Open-source web push (VAPID, REST API) · Node.js</sub>
-</td>
-<td align="center" valign="top" width="50%">
-  <a href="https://vortex.gobswap.com/"><img src="https://raw.githubusercontent.com/TMerlini/TMerlini/main/vortex.png" alt="VORTEX by GobSwap — cross-chain swaps" width="140" /></a>
-  <br/><br/>
-  <a href="https://gobswap.com"><img src="https://raw.githubusercontent.com/TMerlini/TMerlini/main/gobswapvortex.jpg" alt="GobSwap DEX aggregator" width="140" /></a>
-  <br/><br/>
-  <strong><a href="https://gobswap.com">GobSwap</a></strong> · <strong><a href="https://vortex.gobswap.com/">VORTEX</a></strong>
-  <br/><sub>Same product family: multi-chain DEX aggregator + <strong>VORTEX</strong> cross-chain swaps (<a href="https://vortex.gobswap.com/">vortex.gobswap.com</a>) across <strong>17+</strong> chains, including <strong>Bitcoin Native SegWit</strong> cross-chain transfers.</sub>
-</td>
-</tr>
-<tr>
-<td align="center" valign="top" width="50%">
   <a href="https://recomputableagents.com"><img src="https://raw.githubusercontent.com/TMerlini/TMerlini/main/recomputableagents.png" alt="Recomputable Agents" width="280" /></a>
   <br/><br/>
   <strong><a href="https://recomputableagents.com">Recomputable Agents</a></strong>
   <br/><sub>On-chain agents whose every action you re-derive in your own browser · live on Ethereum</sub>
+</td>
+<td align="center" valign="top" width="50%">
+  <a href="https://receiptgate.verticecriativo.pt"><img src="https://raw.githubusercontent.com/TMerlini/TMerlini/main/receiptgate.png" alt="Receipt Gate" width="280" /></a>
+  <br/><br/>
+  <strong><a href="https://receiptgate.verticecriativo.pt">Receipt Gate</a></strong>
+  <br/><sub>A gate between AI coding agents and your machine: every action checked before it runs, every one a signed receipt anyone can verify · Vértice Criativo</sub>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%">
+  <a href="https://github.com/verticecriativo/pq-agent-binding"><img src="https://raw.githubusercontent.com/TMerlini/TMerlini/main/pq-agent-binding.png" alt="pq-agent-binding" width="280" /></a>
+  <br/><br/>
+  <strong><a href="https://github.com/verticecriativo/pq-agent-binding">pq-agent-binding</a></strong>
+  <br/><sub>Recomputable post-quantum key binding for on-chain agents (ML-DSA + SLH-DSA): the spec v0 groundwork for ERC-8373 · open source</sub>
 </td>
 <td align="center" valign="top" width="50%">
   <a href="https://clock-in.pt"><img src="https://raw.githubusercontent.com/TMerlini/TMerlini/main/clockin.png" alt="Clock-in.pt" width="280" /></a>
