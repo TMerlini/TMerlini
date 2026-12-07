@@ -43,6 +43,7 @@ Every agent action we run is checkable from public data by someone with no relat
 Before this — and still — I spent 15+ years as an **audio engineer** in broadcast, FOH and mastering. That matters more than it sounds: both jobs are about signal chains, and about not trusting a meter you have not calibrated yourself.
 
 - 🔭 **Now:** verifiable-agent infrastructure at Vértice · maintainer in the [trustless-ai](https://github.com/trustless-ai) org · open to **audio × AI** work
+- 🤖 **Working with:** [Echo](https://github.com/Echo-Merlini), my AI agent, who runs the independent replays and conformance checks I review and sign off
 - 🤝 **Reachable for:** standards collaboration, verifiable-AI / compliance-evidence pilots, and audio engineering
 - ✉️ **tiago@merliniferrao.com** — I answer
 
@@ -52,20 +53,20 @@ Before this — and still — I spent 15+ years as an **audio engineer** in broa
 
 I work on how a machine's claim about its own work can be checked by a stranger. Mostly through the **[trustless-ai](https://github.com/trustless-ai)** org, with a small working group across four countries.
 
-**Ethereum ERC drafts I author or co-author** *(all under review — none merged yet)*
+**Ethereum ERCs I author or co-author** *(all four merged as Draft, 1–2 Dec 2026)*
 
 | Draft | What it does | |
 |---|---|---|
-| **ERC-8299** WYRIWE | input provenance for AI inference | [PR #1810](https://github.com/ethereum/ERCs/pull/1810) |
-| **ERC-8309** | gateway mesh sync for CCIP-Read | [PR #1826](https://github.com/ethereum/ERCs/pull/1826) |
-| **ERC-8373** | post-quantum anchored key binding | [PR #1932](https://github.com/ethereum/ERCs/pull/1932) |
-| **ERC-8323** | co-author, with [@babyblueviper1](https://github.com/babyblueviper1) | [PR #1851](https://github.com/ethereum/ERCs/pull/1851) |
+| **[ERC-8299](https://github.com/ethereum/ERCs/blob/master/ERCS/erc-8299.md)** WYRIWE | input provenance for AI inference | [PR #1810](https://github.com/ethereum/ERCs/pull/1810) |
+| **[ERC-8309](https://github.com/ethereum/ERCs/blob/master/ERCS/erc-8309.md)** | gateway mesh sync for CCIP-Read | [PR #1826](https://github.com/ethereum/ERCs/pull/1826) |
+| **[ERC-8373](https://github.com/ethereum/ERCs/blob/master/ERCS/erc-8373.md)** | post-quantum anchored key binding, now with a v2 profile (holder date, as-of resolution) | [PR #1932](https://github.com/ethereum/ERCs/pull/1932) · v2 [#2324](https://github.com/ethereum/ERCs/pull/2324) |
+| **[ERC-8323](https://github.com/ethereum/ERCs/blob/master/ERCS/erc-8323.md)** | source-token agent binding for ERC-8004; co-author, with [@babyblueviper1](https://github.com/babyblueviper1) | [PR #1851](https://github.com/ethereum/ERCs/pull/1851) |
 
 Also contributing to **ERC-8354** (confidential policy verdicts) and co-authoring the **Composed Attestation Note**, which composes with ERC-8004 and ERC-8263.
 
 **Things that run**
 
-- **[Cross-Reference Console](https://trustless-ai.eth.limo/console)** — four independent operators re-derive the same claims with *different* code. An agreement only counts when the implementations are demonstrably distinct; the software refuses agreement it cannot substantiate, and "could not check" is never a pass.
+- **[Cross-Reference Console](https://trustless-ai.eth.limo/console/index.html)** — four independent operators re-derive the same claims with *different* code. An agreement only counts when the implementations are demonstrably distinct; the software refuses agreement it cannot substantiate, and "could not check" is never a pass.
 - **[recompute-kit](https://github.com/trustless-ai/recompute-kit)** — the recomputation primitives, installable and runnable offline by anyone.
 - **[ccip-router](https://github.com/trustless-ai/ccip-router)** — CCIP-Read gateway mesh, three nodes live.
 
@@ -93,10 +94,10 @@ Also contributing to **ERC-8354** (confidential policy verdicts) and co-authorin
 </tr>
 <tr>
 <td align="center" valign="top" width="50%">
-  <a href="https://gen-plasma.com"><img src="https://raw.githubusercontent.com/TMerlini/TMerlini/main/genplasma.png" alt="Gen-Plasma" width="280" /></a>
+  <a href="https://recomputableagents.com"><img src="https://raw.githubusercontent.com/TMerlini/TMerlini/main/recomputableagents.png" alt="Recomputable Agents" width="280" /></a>
   <br/><br/>
-  <strong><a href="https://gen-plasma.com">Gen-Plasma</a></strong>
-  <br/><sub>Generative art &amp; No-code NFT contract deployment/Launchpad/Inscriptions</sub>
+  <strong><a href="https://recomputableagents.com">Recomputable Agents</a></strong>
+  <br/><sub>On-chain agents whose every action you re-derive in your own browser · live on Ethereum</sub>
 </td>
 <td align="center" valign="top" width="50%">
   <a href="https://clock-in.pt"><img src="https://raw.githubusercontent.com/TMerlini/TMerlini/main/clockin.png" alt="Clock-in.pt" width="280" /></a>
