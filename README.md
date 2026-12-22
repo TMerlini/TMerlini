@@ -64,11 +64,19 @@ I work on how a machine's claim about its own work can be checked by a stranger.
 
 Also contributing to **ERC-8354** (confidential policy verdicts) and co-authoring the **Composed Attestation Note**, which composes with ERC-8004 and ERC-8263.
 
+**Independent verification** *(Dec 2026)*
+
+- **ethereum/EthLib:** x86_64 + arm64 kernel replays of `c4474ed4` and `pq@246adf33` (2,329 / 2,670 modules, 0 failed), cited in `SOUNDNESS.md`: [#7084](https://github.com/ethereum/EthLib/pull/7084), merged
+- **Lean Mathlib:** build-cache reproducibility bug, 19 `.olean.private`/`.ilean` files in 10 modules differ from source builds: [#47606](https://github.com/leanprover-community/mathlib4/issues/47606); cause (`says` + `CI`) confirmed 19/19 both ways, fix [#47694](https://github.com/leanprover-community/mathlib4/pull/47694) pending
+- **anthropics/rattle:** public-cache vs source-build mismatch ([#385](https://github.com/anthropics/rattle/issues/385)); CPython 3.14.2 forkserver `argv` bug in `check.py` ([#1542](https://github.com/anthropics/rattle/issues/1542))
+- **anthropics/FlashProve:** 0.20.0 re-check, 13/13 binaries rebuild identical on x86_64 + aarch64; missing `certifi` pin and x86-only hashes ([#8](https://github.com/anthropics/FlashProve/issues/8))
+
 **Things that run**
 
 - **[Cross-Reference Console](https://trustless-ai.eth.limo/console/index.html)** — four independent operators re-derive the same claims with *different* code. An agreement only counts when the implementations are demonstrably distinct; the software refuses agreement it cannot substantiate, and "could not check" is never a pass.
 - **[recompute-kit](https://github.com/trustless-ai/recompute-kit)** — the recomputation primitives, installable and runnable offline by anyone.
 - **[ccip-router](https://github.com/trustless-ai/ccip-router)** — CCIP-Read gateway mesh, three nodes live.
+- **[lean-replay-watch](https://github.com/trustless-ai/lean-replay-watch)** — weekly x86_64 + arm64 kernel replay of ethereum/lean-sphincs from source (1,608/1,608 modules), plus a drift check on everything it pins.
 
 ---
 
